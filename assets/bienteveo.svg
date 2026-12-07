@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t">
+  <title id="t">bienteveo</title>
+  <defs>
+    <clipPath id="cabeza">
+      <circle cx="232" cy="270" r="150"/>
+    </clipPath>
+  </defs>
+
+  <!-- fondo -->
+  <rect width="512" height="512" fill="#EAF2F0"/>
+
+  <!-- pecho amarillo -->
+  <ellipse cx="236" cy="540" rx="200" ry="150" fill="#F6C915"/>
+
+  <!-- cresta: dos púas negras y la amarilla escondida al centro -->
+  <path d="M168 136 L176 78 L206 124 Z" fill="#111"/>
+  <path d="M206 124 L232 52 L258 124 Z" fill="#F6C915"/>
+  <path d="M258 124 L290 82 L296 138 Z" fill="#111"/>
+
+  <!-- cabeza -->
+  <g clip-path="url(#cabeza)">
+    <rect x="60" y="100" width="360" height="340" fill="#FFFFFF"/>
+    <!-- gorro negro -->
+    <path d="M60 100 H420 V198 Q260 176 60 214 Z" fill="#111"/>
+    <!-- antifaz negro -->
+    <path d="M60 246 Q240 222 420 236 V296 Q240 290 60 312 Z" fill="#111"/>
+  </g>
+
+  <!-- ojo enorme que te mira -->
+  <circle cx="300" cy="264" r="38" fill="#FFFFFF"/>
+  <circle cx="316" cy="266" r="17" fill="#111"/>
+  <circle cx="322" cy="259" r="5" fill="#FFFFFF"/>
+
+  <!-- pico grueso y exagerado -->
+  <path d="M370 236 L496 262 Q504 266 494 272 L370 298 Z" fill="#111"/>
+  <path d="M384 268 L478 267" stroke="#EAF2F0" stroke-width="3" stroke-linecap="round"/>
+</svg>

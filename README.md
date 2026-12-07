@@ -1,4 +1,9 @@
-# Realismo Ultra
+<p align="center"><img src="assets/bienteveo.svg" width="180" alt="bienteveo"></p>
+
+# bienteveo
+
+Prompts para generar imágenes y videos que se ven reales, con cualquier modelo.
+Trae la skill **Realismo Ultra** para Claude.
 
 Skill para Claude que convierte un pedido de foto en un prompt que da imágenes que
 parecen tomadas por una persona, no generadas por IA. Funciona con:
@@ -31,6 +36,6 @@ parecen tomadas por una persona, no generadas por IA. Funciona con:
 
 ## Uso
 
-Copia la carpeta en `~/.claude/skills/realismo-ultra/` y pide, por ejemplo:
+Copia `SKILL.md`, `MODELOS.md` y `PUBLICIDAD.md` en `~/.claude/skills/realismo-ultra/` y pide, por ejemplo:
 "una foto real de una familia cenando en Bogotá, para Nano Banana" o
 "lote de 10 anuncios luminosos de mi spray con estas dos fotos de referencia".
