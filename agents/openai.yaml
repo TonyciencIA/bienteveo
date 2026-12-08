@@ -1,6 +1,7 @@
 interface:
   display_name: "bienteveo"
-  short_description: "Prompts de foto y video con realismo y composición"
+  short_description: "Imágenes con intención y animaciones sencillas"
   icon_small: "./assets/bienteveo.svg"
   icon_large: "./assets/bienteveo.svg"
-  default_prompt: "Usa $bienteveo para convertir mi escena en un prompt fotográfico natural, con composición, luz y color adaptados al modelo que elija."
+  brand_color: "#44b1ff"
+  default_prompt: "Usa $bienteveo para crear una imagen con composición y luz creíbles o una animación sencilla con la paleta de mi marca."

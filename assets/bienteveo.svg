@@ -7,15 +7,15 @@
   </defs>
 
   <!-- fondo -->
-  <rect width="512" height="512" fill="#EAF2F0"/>
+  <rect width="512" height="512" rx="88" fill="#0a0a0b"/>
 
   <!-- pecho amarillo -->
   <ellipse cx="236" cy="540" rx="200" ry="150" fill="#F6C915"/>
 
   <!-- cresta: dos púas negras y la amarilla escondida al centro -->
-  <path d="M168 136 L176 78 L206 124 Z" fill="#111"/>
+  <path d="M168 136 L176 78 L206 124 Z" fill="#2a2a2e"/>
   <path d="M206 124 L232 52 L258 124 Z" fill="#F6C915"/>
-  <path d="M258 124 L290 82 L296 138 Z" fill="#111"/>
+  <path d="M258 124 L290 82 L296 138 Z" fill="#2a2a2e"/>
 
   <!-- cabeza -->
   <g clip-path="url(#cabeza)">
@@ -32,6 +32,6 @@
   <circle cx="322" cy="259" r="5" fill="#FFFFFF"/>
 
   <!-- pico grueso y exagerado -->
-  <path d="M370 236 L496 262 Q504 266 494 272 L370 298 Z" fill="#111"/>
-  <path d="M384 268 L478 267" stroke="#EAF2F0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M370 236 L496 262 Q504 266 494 272 L370 298 Z" fill="#2a2a2e"/>
+  <path d="M384 268 L478 267" stroke="#44b1ff" stroke-width="3" stroke-linecap="round"/>
 </svg>

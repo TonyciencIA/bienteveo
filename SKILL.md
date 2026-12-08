@@ -1,9 +1,28 @@
 ---
 name: bienteveo
-description: Escribe y mejora prompts de fotografía y video realistas para Gemini/Nano Banana, Imagen, Veo, FLUX y GPT Image. Úsala para escenas cotidianas, composición con varios planos, productos con referencias y publicidad luminosa, o para corregir piel plástica, luz artificial y tinte amarillo. No está orientada a ilustración, logos ni interfaces.
+description: Crea imágenes con composición y luz creíbles, adapta prompts fotográficos al generador disponible y construye animaciones sencillas en SVG, HTML/CSS o GIF. Úsala para contenido visual, escenas con varios planos, productos con referencias y loops para creadores. No sustituye un editor de video completo.
 ---
 
 # bienteveo
+
+## Elige la salida
+
+- **Imagen o prompt fotográfico:** sigue el método Realismo Ultra de abajo. Si se
+  pide un archivo, usa el generador disponible; si solo se pide el prompt, entrégalo.
+- **Animación sencilla con código** (ícono, título, entrada de texto, loop o placa):
+  lee [references/animacion.md](references/animacion.md). Entrega SVG, HTML/CSS o
+  GIF real y editable. Las reglas de cámara de esta página solo aplican a fotografía.
+- **Video fotográfico generado:** usa el adaptador Veo de [MODELOS.md](MODELOS.md),
+  verificando primero qué proveedor y opciones existen en el entorno.
+
+Para piezas de Tony Ciencia, los colores verificados están en
+[assets/brand/tokens.json](assets/brand/tokens.json). Para otra marca, respeta su
+identidad. Ejemplos ejecutables: [examples/motion.html](examples/motion.html).
+Los agentes que alojan la skill y los generadores de imagen son cosas distintas:
+Claude, Codex y Antigravity pueden cargar las instrucciones, pero el acceso a un
+generador depende de las herramientas y autenticación de cada instalación.
+
+## Fotografía · Realismo Ultra
 
 Motor: **Realismo Ultra**. Entrega prompts adaptados al generador elegido. Si el usuario
 pide también generar la imagen, utiliza una herramienta de imagen disponible y verifica
@@ -21,7 +40,7 @@ dentro de la imagen va siempre en el idioma final del anuncio.
 
 ---
 
-## 1. Flujo (en silencio, en una sola respuesta)
+## 1. Flujo fotográfico (en silencio, en una sola respuesta)
 
 1. **Límites** (sección 2). Pueden frenar todo lo demás.
 2. **Modo:** `Foto encontrada` (parece hecha por alguien) o `Publicidad luminosa`

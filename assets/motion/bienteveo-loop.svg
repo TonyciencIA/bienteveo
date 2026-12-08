@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">Bienteveo te mira</title>
+  <desc id="desc">Bichofué amarillo y negro que flota y parpadea suavemente.</desc>
+  <style>
+    .bird { animation: float 4s ease-in-out infinite; transform-origin: 256px 300px; }
+    .eye { animation: blink 4s infinite; transform-origin: 300px 264px; }
+    @keyframes float { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-8px) } }
+    @keyframes blink { 0%,43%,49%,100% { transform:scaleY(1) } 46% { transform:scaleY(.08) } }
+    @media (prefers-reduced-motion:reduce) { .bird,.eye { animation:none } }
+  </style>
+  <defs><clipPath id="head"><circle cx="232" cy="270" r="150"/></clipPath></defs>
+  <rect width="512" height="512" rx="88" fill="#0a0a0b"/>
+  <g class="bird">
+    <ellipse cx="236" cy="540" rx="200" ry="150" fill="#F6C915"/>
+    <path d="M168 136 176 78 206 124Z M258 124 290 82 296 138Z" fill="#2a2a2e"/>
+    <path d="M206 124 232 52 258 124Z" fill="#F6C915"/>
+    <g clip-path="url(#head)">
+      <rect x="60" y="100" width="360" height="340" fill="#f5f5f7"/>
+      <path d="M60 100H420V198Q260 176 60 214Z M60 246Q240 222 420 236V296Q240 290 60 312Z" fill="#111"/>
+    </g>
+    <g class="eye">
+      <circle cx="300" cy="264" r="38" fill="#f5f5f7"/>
+      <circle cx="316" cy="266" r="17" fill="#111"/>
+      <circle cx="322" cy="259" r="5" fill="#f5f5f7"/>
+    </g>
+    <path d="M370 236 496 262Q504 266 494 272L370 298Z" fill="#2a2a2e"/>
+    <path d="M384 268 478 267" stroke="#44b1ff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
