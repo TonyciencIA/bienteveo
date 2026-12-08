@@ -70,3 +70,6 @@ yellow breast as its own accent. [Design references](docs/diseno.md).
 **Antonio Duque / Tony Ciencia:** concept and art direction.
 **Codex (OpenAI):** AI assistance with skill development, the paper-cut bird
 character, blinking animation, documentation, integration and validation.
+**Grok (xAI):** CLI contribution to the Nano Banana 3 material-review checklist,
+reviewed and integrated with Codex.
+**Claude (Anthropic):** initial method and SVG logo contribution.

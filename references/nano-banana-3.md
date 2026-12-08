@@ -85,4 +85,33 @@ No subas de golpe a más resolución ni añadas muchas etiquetas de detalle. Pru
 una corrección cada vez. Si el usuario pidió solo adaptar el prompt, entrega ese
 texto sin ejecutar una generación. Antes de una tanda facturada, acuerda su alcance.
 
+## Revisión visual de materiales
+
+Contribución propuesta por **Grok (xAI) mediante su CLI** y revisada e integrada
+con Codex. Cuando existan las salidas A y B, compáralas con el mismo encuadre y
+la misma ampliación. Estas comprobaciones no constituyen una validación del
+ajuste: aún no se ejecutó una comparación visual de Nano Banana 3 en este repo.
+
+1. **Piel adulta.** En cara y manos, busca variación tonal suave e irregular,
+   pliegues finos y brillo solo donde llega la luz. Anota una superficie uniforme,
+   cerosa o plástica. Limita esta lectura a la persona adulta del brief; los
+   menores conservan las restricciones del [método principal](../SKILL.md).
+2. **Algodón.** Busca trama discreta, costuras y pliegues acordes al peso de la
+   tela. Anota volúmenes que parezcan espuma o acolchado. Conserva los materiales
+   blandos o plásticos pedidos a propósito y el acabado del pixel art o la ilustración.
+3. **Miga y corteza.** Si hay pan, comprueba la corteza quebradiza y las cavidades
+   de distintos tamaños en la miga. Anota los poros uniformes de aspecto sintético.
+4. **Brillo de la comida.** La humedad o grasa debe corresponder a cada alimento.
+   Anota una capa brillante idéntica sobre pescado, arroz, patacones y limón.
+5. **Reflejos por material.** El plato de cerámica, el cubierto de metal y la madera
+   conservan acabados distintos. Anota también si piel húmeda o metal quedaron
+   totalmente mates al intentar corregir el brillo.
+6. **Distancia del brief.** Juzga la textura a la distancia pedida. Anota si B solo
+   parece más detallado porque lo ampliaste más que A, o si el grano convierte una
+   escena cotidiana en una macrofotografía.
+
+Registra la superficie y el cambio observado, incluidas regresiones. Una pareja
+comparada de esta manera ofrece una primera impresión, no una mejora demostrada
+para todos los briefs.
+
 [Adaptadores](../MODELOS.md) · [Método](../SKILL.md)

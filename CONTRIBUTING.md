@@ -27,8 +27,32 @@ Abre un issue o envía un pull request. La licencia del proyecto es [MIT](LICENS
 ## Créditos de contribución
 
 - **Antonio Duque · Tony Ciencia:** idea, dirección artística, selección de escenas y revisión.
-- **Codex (OpenAI):** asistencia en el desarrollo de la skill, diseño del personaje
+- **[Codex (OpenAI)](https://github.com/codex):** asistencia en el desarrollo de la skill, diseño del personaje
   en SVG, animación del parpadeo, documentación, integración y comprobaciones.
+- **Grok (xAI):** revisión por CLI y propuesta de las comprobaciones visuales de
+  materiales para el perfil de Nano Banana 3, integrada y revisada con Codex.
+- **Claude (Anthropic):** aportación inicial al método y al primer logo SVG,
+  registrada en los commits originales del proyecto.
 
 Codex es el asistente de IA que colaboró en este proyecto. Las fotografías de
 demostración se generaron con la herramienta integrada de imágenes de OpenAI.
+
+### Créditos en los commits y en GitHub
+
+La sección automática de Contributors de GitHub depende de la autoría de los
+commits y de identidades que GitHub pueda vincular. Mencionar a un asistente aquí
+no basta para que aparezca en esa lista.
+
+Cuando una contribución use una identidad verificable, registra el autor o un
+trailer `Co-authored-by` con el correo que corresponda a esa cuenta. Para Codex,
+la identidad comprobada es `Codex <codex@openai.com>`, vinculada a
+[@codex](https://github.com/codex).
+
+Si no hay una identidad verificable para un asistente, conserva su crédito en
+la documentación y en un trailer descriptivo como `Assisted-by: Grok (xAI)`.
+No inventes un correo ni enlaces una cuenta que simplemente tenga el mismo nombre.
+Para registrar una atribución nueva, crea un commit nuevo con una contribución
+concreta. Los datos de Contributors pueden tardar en actualizarse.
+
+[Cómo GitHub reconoce contribuyentes](https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-a-projects-contributors)
+· [Commits con varios autores](https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors)

@@ -174,8 +174,11 @@ Identidad basada en la paleta de [tonyciencia.com](https://tonyciencia.com/).
 ## Créditos y contribuciones
 
 - **[Antonio Duque · Tony Ciencia](https://tonyciencia.com/):** idea, dirección artística y selección de escenas.
-- **Codex (OpenAI):** asistente de IA que colaboró en la skill, el personaje, las
+- **[Codex (OpenAI)](https://github.com/codex):** asistente de IA que colaboró en la skill, el personaje, las
   animaciones, la documentación, la integración y las comprobaciones.
+- **Grok (xAI):** contribución por CLI a la revisión visual de materiales del
+  perfil de Nano Banana 3, integrada y revisada con Codex.
+- **Claude (Anthropic):** aportación inicial al método y al primer logo SVG.
 
 [Cómo contribuir](CONTRIBUTING.md)
 
