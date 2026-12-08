@@ -1,7 +1,7 @@
 interface:
   display_name: "bienteveo"
-  short_description: "Imágenes con intención y animaciones sencillas"
+  short_description: "Prompts adaptados a GPT Image y Nano Banana 3"
   icon_small: "./assets/bienteveo-pixel-art.png"
   icon_large: "./assets/bienteveo-pixel-art.png"
   brand_color: "#44b1ff"
-  default_prompt: "Usa $bienteveo para crear una imagen con GPT Image o Gemini/Nano Banana, o una animación sencilla con código y la paleta de mi marca."
+  default_prompt: "Usa $bienteveo para adaptar mi escena a GPT Image o Nano Banana 3, con materiales creíbles y corrección del acabado plástico si aparece."

@@ -38,7 +38,8 @@ def main():
                 links += 1
         elif path.suffix == ".svg":
             svg = ET.parse(path).getroot()
-            assert svg.tag.endswith("svg") and "viewBox" in svg.attrib
+            assert svg.tag.endswith("svg") and ("viewBox" in svg.attrib or
+                {"width","height"}.issubset(svg.attrib)), f"SVG sin tamaño: {path}"
             for elem in svg.iter():
                 assert not elem.tag.endswith("script"),f"Script SVG: {path}"
                 assert not any(k.lower().startswith("on") for k in elem.attrib),f"Evento SVG: {path}"

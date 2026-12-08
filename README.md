@@ -5,6 +5,12 @@
 <h1 align="center">bienteveo</h1>
 <p align="center"><strong>Imágenes con intención. Animaciones con vida.</strong></p>
 <p align="center">Una skill abierta para Claude Code, Codex y Antigravity.<br>Imágenes con GPT Image y Gemini/Nano Banana · Animaciones sencillas con código.</p>
+<table align="center">
+  <tr>
+    <td align="center" width="220"><a href="MODELOS.md#gpt-image"><img src="assets/providers/openai-blossom.svg" width="64" height="64" alt="OpenAI"></a><br><strong>GPT Image</strong><br><sub>OpenAI</sub></td>
+    <td align="center" width="220"><a href="MODELOS.md#gemini--nano-banana-3"><img src="assets/providers/nano-banana-3.svg" width="64" height="64" alt="Identificador de Nano Banana 3"></a><br><strong>Nano Banana 3</strong><br><sub>Gemini · Google</sub></td>
+  </tr>
+</table>
 <p align="center"><a href="#empieza-aquí">Instalar</a> · <a href="#mira-lo-que-puedes-crear">Galería</a> · <a href="examples/motion.html">Demo HTML</a> · <a href="docs/ejemplos.md">Prompts</a> · <a href="README.en.md">English</a></p>
 
 ---
@@ -43,6 +49,25 @@ y una versión estática para quienes prefieren menos movimiento.
 
 En Codex también puedes escribir `$bienteveo`; en Claude Code, `/bienteveo`.
 Los agentes cargan la skill; el generador de imagen lo aporta tu entorno.
+
+## Un mismo brief, un prompt para cada generador
+
+Bienteveo identifica si elegiste **GPT Image** o **Nano Banana 3** antes de redactar.
+Conserva la escena y cambia el énfasis de materiales, restricciones y edición.
+
+Para la apariencia plástica o esponjosa reportada en Nano Banana, el perfil nuevo
+combina texturas físicas concretas con una exclusión breve dentro del prompt.
+Se aplica a fotografía y al material que falla; respeta estilos intencionales
+como pixel art, ilustración, plástico real o personajes de peluche.
+
+```text
+Usa bienteveo para Nano Banana 3. Conserva esta escena, pero adapta el prompt:
+la piel y la ropa están saliendo plásticas y esponjosas.
+```
+
+[Ver el ajuste de materiales y los ejemplos GPT / Nano Banana 3 →](references/nano-banana-3.md)
+La adaptación está documentada para probar; todavía no hay una comparación
+visual ejecutada con Nano Banana 3 en este repositorio.
 
 ## Mira lo que puedes crear
 
@@ -156,3 +181,4 @@ Identidad basada en la paleta de [tonyciencia.com](https://tonyciencia.com/).
 
 Código e instrucciones bajo licencia [MIT](LICENSE). La galería se identifica
 como contenido generado; los nombres comerciales pertenecen a sus titulares.
+[Procedencia de los identificadores visuales](assets/providers/README.md).

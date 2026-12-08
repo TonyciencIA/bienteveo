@@ -4,6 +4,8 @@
 
 <p align="center"><img src="assets/bienteveo-pixel-art.png" width="320" alt="Bienteveo pixel-art logo: a plump yellow and orange kiskadee with an enlarged eye."></p>
 
+<p align="center"><img src="assets/providers/openai-blossom.svg" width="52" height="52" alt="OpenAI"> &nbsp; <img src="assets/providers/nano-banana-3.svg" width="52" height="52" alt="Nano Banana 3 compatibility icon"><br><strong>GPT Image · Nano Banana 3</strong></p>
+
 An open Agent Skill for **Claude Code, Codex and Google Antigravity**, targeting
 **GPT Image and Gemini / Nano Banana**. It helps
 creators describe believable photography, compose scenes and build small editable
@@ -39,6 +41,9 @@ while keeping its body still. Deliver editable SVG and a static fallback.
   Includes pause and reduced motion; no external services.
 - [Animated SVG](assets/motion/bienteveo-loop.svg) and [motion guide](references/animacion.md).
 - [Model adapters](MODELOS.md): GPT Image and Gemini / Nano Banana.
+- [Nano Banana 3 material profile](references/nano-banana-3.md): model-specific
+  prompt adaptation for reported plastic or foam-like photographic textures.
+  This is a proposed adjustment, not a validated Nano Banana 3 comparison.
 
 To reproduce the header GIF locally:
 
@@ -57,6 +62,8 @@ Brand colors come from [Tony Ciencia](https://tonyciencia.com/), with the bird's
 yellow breast as its own accent. [Design references](docs/diseno.md).
 
 [Contribute](CONTRIBUTING.md) · [MIT license](LICENSE) · [Español](README.md)
+
+[Provider icon sources and attribution](assets/providers/README.md).
 
 ## Credits
 

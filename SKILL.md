@@ -1,6 +1,6 @@
 ---
 name: bienteveo
-description: Crea imágenes con composición y luz creíbles para GPT Image y Gemini/Nano Banana, y construye animaciones sencillas en SVG, HTML/CSS o GIF. Úsala para contenido visual, escenas con varios planos, productos con referencias y loops para creadores.
+description: Adapta prompts de imagen a GPT Image y Gemini/Nano Banana 3, con composición, luz y materiales creíbles, y crea animaciones sencillas con código. Úsala para escenas con varios planos, producto con referencias o corregir apariencia plástica en fotografías.
 ---
 
 # bienteveo
@@ -17,6 +17,19 @@ description: Crea imágenes con composición y luz creíbles para GPT Image y Ge
 Los generadores de imagen compatibles son **GPT Image y Gemini/Nano Banana**.
 Elige entre ellos según el pedido y las herramientas disponibles. Si ninguno está
 configurado, entrega el prompt y explica qué falta para generar el archivo.
+
+**Adapta antes de redactar.** Identifica el generador y la versión a partir del
+pedido o de la herramienta. Si dice «Nano Banana 3», «Banana 3» o «la nueva banana»,
+usa ese perfil y comprueba que la herramienta lo ofrezca; no presentes otra versión
+como si fuera la tercera. Si no se especifica generador, usa el que esté configurado
+y nómbralo, o pregunta si elegirlo cambia la entrega. No copies el mismo prompt
+entre generadores: conserva el brief y aplica su adaptador de [MODELOS.md](MODELOS.md).
+
+Para fotografía en Nano Banana 3, lee [references/nano-banana-3.md](references/nano-banana-3.md).
+Selecciona uno o dos materiales de la escena. Si se reporta textura plástica o
+esponjosa, combina anclas físicas con una exclusión breve dentro del prompt;
+en edición, cambia solo esas superficies. Este ajuste no se aplica a pixel art,
+ilustración ni materiales plásticos o blandos pedidos intencionalmente.
 
 Para piezas de Tony Ciencia, los colores verificados están en
 [assets/brand/tokens.json](assets/brand/tokens.json). Para otra marca, respeta su
@@ -50,8 +63,10 @@ dentro de la imagen va siempre en el idioma final del anuncio.
    (anuncio de producto, limpio y brillante, pero creíble). Ver sección 3.
 3. **Origen:** quién tomó la foto, con qué aparato y en qué momento (sección 4).
 4. **Hechos físicos:** luz, color, materiales, cuerpo y desorden (sección 5).
-5. **Adaptador del modelo:** cómo se dicen las exclusiones, las referencias y el
-   texto según el modelo. Lee la sección relevante de [MODELOS.md](MODELOS.md).
+5. **Adaptador del modelo:** referencias, texto y tratamiento de materiales según
+   el generador. GPT usa restricciones breves; Nano Banana 3 combina descripción
+   física con exclusión focalizada cuando se reporta un acabado artificial.
+   Lee la sección relevante de [MODELOS.md](MODELOS.md).
 6. **Entrega** en el formato de la sección 8 y pasa la revisión de la sección 9.
 
 Si el pedido es ambiguo, elige la versión más cotidiana, dila en la línea de
@@ -220,7 +235,9 @@ solo cambia la escena. Detalle en `PUBLICIDAD.md`.
 - [ ] Abre con frase de origen que dice "photo" o "photograph"
 - [ ] Tiene fuente de luz, dirección y temperatura de color
 - [ ] Tiene formato, distancia, posición del sujeto y un rasgo de cámara común
-- [ ] Exclusiones escritas como pide el modelo (en Gemini/Nano Banana: en positivo)
+- [ ] Generador y versión identificados; no se reutilizó el prompt sin adaptar
+- [ ] En Nano Banana 3: materiales descritos físicamente y exclusiones breves, si aplican
+- [ ] El ajuste de textura no contradice el estilo pedido ni cambia plástico real
 - [ ] Ninguna palabra prohibida; nada de pesos `(x:1.5)`, `::` ni `--no`
 - [ ] El texto dentro de la imagen va sin comillas tipográficas (ver `MODELOS.md`)
 
