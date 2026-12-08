@@ -1,29 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
-  <title id="title">Bienteveo te mira</title>
-  <desc id="desc">Bichofué amarillo y negro que flota y parpadea suavemente.</desc>
-  <style>
-    .bird { animation: float 4s ease-in-out infinite; transform-origin: 256px 300px; }
-    .eye { animation: blink 4s infinite; transform-origin: 300px 264px; }
-    @keyframes float { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-8px) } }
-    @keyframes blink { 0%,43%,49%,100% { transform:scaleY(1) } 46% { transform:scaleY(.08) } }
-    @media (prefers-reduced-motion:reduce) { .bird,.eye { animation:none } }
-  </style>
-  <defs><clipPath id="head"><circle cx="232" cy="270" r="150"/></clipPath></defs>
-  <rect width="512" height="512" rx="88" fill="#0a0a0b"/>
-  <g class="bird">
-    <ellipse cx="236" cy="540" rx="200" ry="150" fill="#F6C915"/>
-    <path d="M168 136 176 78 206 124Z M258 124 290 82 296 138Z" fill="#2a2a2e"/>
-    <path d="M206 124 232 52 258 124Z" fill="#F6C915"/>
-    <g clip-path="url(#head)">
-      <rect x="60" y="100" width="360" height="340" fill="#f5f5f7"/>
-      <path d="M60 100H420V198Q260 176 60 214Z M60 246Q240 222 420 236V296Q240 290 60 312Z" fill="#111"/>
-    </g>
-    <g class="eye">
-      <circle cx="300" cy="264" r="38" fill="#f5f5f7"/>
-      <circle cx="316" cy="266" r="17" fill="#111"/>
-      <circle cx="322" cy="259" r="5" fill="#f5f5f7"/>
-    </g>
-    <path d="M370 236 496 262Q504 266 494 272L370 298Z" fill="#2a2a2e"/>
-    <path d="M384 268 478 267" stroke="#44b1ff" stroke-width="3" stroke-linecap="round"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" class="" role="img" aria-label="Bichofué de papel, con ojo enorme y pico asimétrico">
+<title>Bienteveo · el observador de papel</title>
+<style>.bienteveo-eye{transform-origin:270px 192px;animation:bienteveo-blink 4s linear infinite}@keyframes bienteveo-blink{0%,66%,78%,100%{transform:scaleY(1)}72%{transform:scaleY(.035)}}@media(prefers-reduced-motion:reduce){.bienteveo-eye{animation:none}}</style>
+<rect width="512" height="512" rx="72" fill="#0a0a0b"/>
+<path d="M 159 293 L 55 332 L 92 269 L 71 257 L 175 246 Z " fill="#2a2a2e" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 160 262 C 230 224 334 247 345 310 C 369 375 304 425 242 419 C 175 431 126 383 137 322 Z " fill="#F6C915" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 141 227 C 116 181 127 115 176 96 C 229 67 276 88 309 132 C 355 187 336 247 284 272 C 234 297 168 273 141 227 Z " fill="#f5f5f7" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 132 167 C 126 128 160 94 204 87 L 192 61 L 232 89 L 259 49 L 264 101 L 294 82 L 282 123 C 304 130 316 146 323 163 L 276 150 L 247 139 L 209 151 L 177 151 L 150 175 Z " fill="#2a2a2e" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 132 192 C 174 172 225 166 303 168 C 346 170 352 223 307 246 L 223 258 L 147 239 L 130 217 Z " fill="#111113" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 162 249 L 253 267 L 211 295 L 174 275 Z " fill="#f5f5f7" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 179 320 C 214 294 277 307 294 337 L 268 343 L 287 354 L 252 356 L 264 372 C 215 393 173 367 179 320 Z " fill="#2a2a2e" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 191 331 Q 224 344 260 328" fill="none" stroke="#44b1ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 195 344 Q 220 354 245 349" fill="none" stroke="#f5f5f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 304 360 L 314 352 M 306 375 L 321 366 M 296 390 L 311 384" fill="none" stroke="#2a2a2e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 215 415 L 204 455 L 173 462 M 204 455 L 223 466" fill="none" stroke="#f5f5f7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 278 411 L 294 449 L 327 459 M 294 449 L 282 465" fill="none" stroke="#f5f5f7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 81 470 L 433 470" fill="none" stroke="#44b1ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 313 179 L 485 213 L 346 245 L 313 228 Z " fill="#2a2a2e" stroke="#f5f5f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 337 226 L 465 214" fill="none" stroke="#44b1ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="bienteveo-eye"><ellipse cx="267" cy="191" rx="59" ry="63" fill="#f5f5f7" stroke="#44b1ff" stroke-width="3"/><ellipse cx="285.5" cy="189" rx="25.5" ry="30" fill="#F6C915"/><ellipse cx="290.5" cy="189.5" rx="20.5" ry="22.5" fill="#111113"/><path d="M287 170 288 183 301 184 289 187 288 198 284 187 277 185 285 182Z" fill="#f5f5f7"/></g></svg>

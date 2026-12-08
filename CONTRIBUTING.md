@@ -23,3 +23,12 @@ y generador usaste. Los ejemplos de otros proveedores deben indicar si solo son
 prompts adaptados.
 
 Abre un issue o envía un pull request. La licencia del proyecto es [MIT](LICENSE).
+
+## Créditos de contribución
+
+- **Antonio Duque · Tony Ciencia:** idea, dirección artística, selección de escenas y revisión.
+- **Codex (OpenAI):** asistencia en el desarrollo de la skill, diseño del personaje
+  en SVG, animación del parpadeo, documentación, integración y comprobaciones.
+
+Codex es el asistente de IA que colaboró en este proyecto. Las fotografías de
+demostración se generaron con la herramienta integrada de imágenes de OpenAI.

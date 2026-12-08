@@ -33,9 +33,28 @@ Se consultaron sus repositorios públicos; no se copiaron sus ilustraciones,
 plantillas ni código. No hay afiliación con esos proyectos. La estructura ayuda
 a entender y compartir la skill; no garantiza difusión ni resultados virales.
 
+## El observador de papel
+
+El personaje actual tiene cuerpo asimétrico de papel recortado, pico exagerado,
+un ojo desproporcionado, ala angulosa y patas desparejas. Mantiene la identidad
+amarilla, blanca y negra del bichofué, con el azul de Tony Ciencia en los detalles.
+Solo parpadea el ojo: ni el cuerpo ni los textos de la cabecera oscilan.
+
+La geometría compartida vive en `scripts/character.py`. Ese archivo genera los
+SVG y actualiza el personaje de la demo; el render GIF utiliza las mismas formas.
+Para reconstruir todos los recursos:
+
+```bash
+python scripts/character.py
+python scripts/render_demo.py --output assets/brand
+```
+
+Dirección artística: Antonio Duque. Desarrollo asistido por Codex (OpenAI).
+
 ## Qué está comprobado
 
-La galería fotográfica se generó con OpenAI `image_gen`. Sus prompts para Gemini
-son adaptaciones y no se presentan como resultados probados allí. La demo de
+La galería fotográfica se generó con la herramienta integrada de imágenes de OpenAI.
+Las cuatro escenas incluyen sus prompts reales y no se presentan como resultados
+probados en otros proveedores. La demo de
 movimiento se construyó con código. La instalación se comprueba con Skills CLI;
 eso no equivale a ejecutar todas las funciones dentro de cada agente.

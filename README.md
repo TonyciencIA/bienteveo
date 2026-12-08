@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/hero.gif" width="1000" alt="Bienteveo. Tu idea, con buen ojo. Un bichofué animado sobre la paleta de Tony Ciencia.">
+  <img src="assets/brand/hero.gif?v=2" width="1000" alt="Bienteveo. El observador de papel: cuerpo quieto, pico exagerado y un ojo enorme que parpadea.">
 </p>
 
 <h1 align="center">bienteveo</h1>
@@ -30,14 +30,14 @@ Añade `-g` para instalarla globalmente. [Instalación manual y rutas →](docs/
 Después, pide algo concreto:
 
 ```text
-Usa bienteveo: un hombre preparando café en una montaña del Eje Cafetero
-colombiano. Manos y café cerca, la persona en medio y las montañas detrás.
-Genera la imagen si tienes una herramienta disponible; formato 3:2.
+Usa bienteveo: una persona negra a punto de comer un plato de pescado
+en una playa de Cartagena. El gesto cerca y la ciudad detrás.
+Genera la imagen si tienes una herramienta disponible; formato 4:3.
 ```
 
 ```text
 Usa bienteveo: anima mi logo en un loop de cuatro segundos. Un parpadeo,
-un movimiento suave y los colores de mi marca. Entrega SVG editable
+el cuerpo quieto y los colores de mi marca. Entrega SVG editable
 y una versión estática para quienes prefieren menos movimiento.
 ```
 
@@ -46,29 +46,35 @@ Los agentes cargan la skill; el generador de imagen lo aporta tu entorno.
 
 ## Mira lo que puedes crear
 
-### 01 · Una acción, tres planos
-
-<p align="center"><img src="assets/ejemplos/cafe-eje-cafetero.png" width="1000" alt="Imagen sintética: un hombre preparando café en una terraza con montañas colombianas al fondo."></p>
-
-**Café en el Eje Cafetero.** Manos que hacen algo, una persona en el plano medio y
-un paisaje que da profundidad. [Copia el prompt →](docs/ejemplos.md#café-en-la-montaña)
+### Personas, lugares y pequeños accidentes
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/ejemplos/pesca-shimano.png" alt="Imagen sintética de una mujer armando una caña; manos y carrete en primer plano."></td>
-    <td width="50%"><img src="assets/ejemplos/valparaiso-lluvia.png" alt="Imagen sintética de una escalera de Valparaíso después de la lluvia."></td>
+    <td width="50%"><img src="assets/ejemplos/cartagena-almuerzo.png" alt="Imagen sintética: un hombre negro, sentado en una playa de Cartagena, acerca el primer bocado de arroz a la boca."></td>
+    <td width="50%"><img src="assets/ejemplos/mujer-bicicleta.png" alt="Imagen sintética: una mujer rubia sentada en la ciclovía después de una caída leve, con la bicicleta a su lado."></td>
   </tr>
   <tr>
-    <td><strong>02 · Un gesto que se entiende</strong><br>Manos, objetos y relaciones físicas.<br><a href="docs/ejemplos.md#pesca-en-primer-plano">Prompt de pesca →</a></td>
-    <td><strong>03 · El lugar cuenta la historia</strong><br>Luz disponible, pintura gastada y lluvia.<br><a href="docs/ejemplos.md#valparaíso-después-de-la-lluvia">Prompt de calle →</a></td>
+    <td><strong>01 · El instante antes del bocado</strong><br>Almuerzo en la playa, Cartagena al fondo.<br><a href="docs/ejemplos.md#almuerzo-en-cartagena">Ver prompt →</a></td>
+    <td><strong>02 · Acaba de pasar</strong><br>Una caída leve, una reacción espontánea.<br><a href="docs/ejemplos.md#mujer-y-bicicleta">Ver prompt →</a></td>
+  </tr>
+  <tr>
+    <td><img src="assets/ejemplos/valparaiso-lluvia.png" alt="Imagen sintética: pasillo escalonado entre casas de Valparaíso después de la lluvia."></td>
+    <td><img src="assets/ejemplos/pan-desayuno.png" alt="Imagen sintética: pan con palta, café y migas sobre una mesa de madera."></td>
+  </tr>
+  <tr>
+    <td><strong>03 · El pasillo después de la lluvia</strong><br>Pintura gastada, humedad y luz disponible.<br><a href="docs/ejemplos.md#pasillo-de-valparaíso">Ver prompt →</a></td>
+    <td><strong>04 · El pan de todos los días</strong><br>Un desayuno que no necesita posar.<br><a href="docs/ejemplos.md#pan-con-palta">Ver prompt →</a></td>
   </tr>
 </table>
 
-Estas fotografías son **sintéticas**, generadas con OpenAI `image_gen`. Los prompts
-para Gemini son adaptaciones aún no probadas allí. El carrete es una aproximación
-visual; para un producto exacto, aporta fotografías auténticas de referencia.
+Estas cuatro fotografías son **sintéticas**, generadas con la herramienta integrada
+de imágenes de OpenAI. Las personas y situaciones son ficticias; no son registros
+documentales. Cada ejemplo incluye el prompt utilizado.
 
-### 04 · Un bichofué con vida
+### El observador de papel
+
+Pico imposible, ala recortada y un ojo que se toma muy en serio mirar. El cuerpo
+permanece inmóvil; solo el ojo parpadea brevemente cada cuatro segundos.
 
 La cabecera es un **GIF hecho con código**, no un video generado. Incluimos su
 script, un [cuadro estático](assets/brand/hero.png) y un
@@ -141,6 +147,13 @@ bienteveo/
 Identidad basada en la paleta de [tonyciencia.com](https://tonyciencia.com/).
 [Referentes y decisiones de diseño →](docs/diseno.md)
 
-Creada por **[Antonio Duque · Tony Ciencia](https://tonyciencia.com/)**.
+## Créditos y contribuciones
+
+- **[Antonio Duque · Tony Ciencia](https://tonyciencia.com/):** idea, dirección artística y selección de escenas.
+- **Codex (OpenAI):** asistente de IA que colaboró en la skill, el personaje, las
+  animaciones, la documentación, la integración y las comprobaciones.
+
+[Cómo contribuir](CONTRIBUTING.md)
+
 Código e instrucciones bajo licencia [MIT](LICENSE). La galería se identifica
 como contenido generado; los nombres comerciales pertenecen a sus titulares.

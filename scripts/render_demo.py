@@ -2,9 +2,9 @@
 from __future__ import annotations
 import argparse
 import json
-import math
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
+from character import bird_frame
 
 ROOT = Path(__file__).resolve().parents[1]
 COLORS = json.loads((ROOT/"assets/brand/tokens.json").read_text(encoding="utf-8"))["colors"]
@@ -23,33 +23,6 @@ def find_font(explicit: str | None, bold: bool = False) -> str:
             return candidate
     raise ValueError("No se encontró una fuente local. Indica --font y --bold-font con rutas TTF.")
 
-def bird_frame(phase: float) -> Image.Image:
-    """Dibujo original con las mismas formas básicas del SVG del proyecto."""
-    im = Image.new("RGBA", (512,512))
-    d = ImageDraw.Draw(im)
-    d.ellipse((36,390,436,690), fill=COLORS["bird_yellow"])
-    d.polygon([(168,136),(176,78),(206,124)], fill=COLORS["border"])
-    d.polygon([(206,124),(232,52),(258,124)], fill=COLORS["bird_yellow"])
-    d.polygon([(258,124),(290,82),(296,138)], fill=COLORS["border"])
-    head = Image.new("RGBA",(512,512),COLORS["text"])
-    h = ImageDraw.Draw(head)
-    h.polygon([(60,100),(420,100),(420,198),(340,185),(260,181),(170,189),(60,214)],fill="#111111")
-    h.polygon([(60,246),(150,235),(240,230),(330,232),(420,236),(420,296),
-               (330,292),(240,292),(150,299),(60,312)],fill="#111111")
-    mask = Image.new("L",(512,512)); ImageDraw.Draw(mask).ellipse((82,120,382,420), fill=255)
-    im.paste(head,(0,0),mask)
-    d = ImageDraw.Draw(im)
-    distance = abs(phase-.46)
-    openness = 1.0 if distance > .045 else max(.07,distance/.045)
-    radius = 38*openness
-    d.ellipse((262,264-radius,338,264+radius),fill=COLORS["text"])
-    if openness > .15:
-        d.ellipse((299,266-17*openness,333,266+17*openness),fill="#111111")
-        d.ellipse((317,259-5*openness,327,259+5*openness),fill=COLORS["text"])
-    d.polygon([(370,236),(496,262),(500,266),(494,272),(370,298)],fill=COLORS["border"])
-    d.line((384,268,478,267),fill=COLORS["highlight"],width=3)
-    return im
-
 def render_frame(phase: float, regular: str, bold: str) -> Image.Image:
     im = Image.new("RGB",(1200,530),COLORS["background"])
     d = ImageDraw.Draw(im)
@@ -60,7 +33,7 @@ def render_frame(phase: float, regular: str, bold: str) -> Image.Image:
     text((48,87),"bienteveo",86,"text",True)
     text((52,210),"Tu idea.",54,"text",True)
     text((52,266),"Con buen ojo.",54,"text",True)
-    underline = 250 + int(18*math.sin(2*math.pi*phase))
+    underline = 250
     d.rounded_rectangle((55,336,55+underline,340),radius=2,fill=COLORS["highlight"])
     text((54,365),"Imágenes · composición · movimiento",23,"secondary")
     x = 54
@@ -75,8 +48,7 @@ def render_frame(phase: float, regular: str, bold: str) -> Image.Image:
         d.line((x,y,x+sx*30,y),fill=COLORS["highlight"],width=2)
         d.line((x,y,x,y+sy*30),fill=COLORS["highlight"],width=2)
     bird = bird_frame(phase).resize((344,344),Image.Resampling.LANCZOS)
-    bob = round(4*math.sin(2*math.pi*phase))
-    im.paste(bird,(786,91+bob),bird)
+    im.paste(bird,(786,91),bird)
     text((790,463),"HECHO PARA MIRAR DISTINTO",14,"secondary",True)
     return im
 
@@ -107,8 +79,9 @@ def main():
     frames[0].save(args.output/"hero.png",optimize=True)
     with Image.open(args.output/"hero.gif") as gif:
         assert gif.n_frames > 1 and gif.info["loop"] == 0
+        actual_frames = gif.n_frames
         actual = sum((gif.seek(i) or gif.info["duration"]) for i in range(gif.n_frames))
-    print(json.dumps({"output":str(args.output),"size":size,"frames":len(frames),
+    print(json.dumps({"output":str(args.output),"size":size,"frames":actual_frames,"sampled_frames":len(frames),
                       "duration_ms":actual,"gif_bytes":(args.output/"hero.gif").stat().st_size}))
 
 if __name__ == "__main__":

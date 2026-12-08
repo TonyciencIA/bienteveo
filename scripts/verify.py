@@ -4,7 +4,7 @@ import re
 import xml.etree.ElementTree as ET
 from urllib.parse import unquote, urlsplit
 import yaml
-from PIL import Image
+from PIL import Image, ImageChops
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -49,10 +49,19 @@ def main():
             with Image.open(path) as im:
                 im.verify()
     with Image.open(ROOT/"assets/brand/hero.gif") as gif:
-        assert gif.n_frames >= 8 and gif.info["loop"] == 0
-        first = gif.convert("RGB").tobytes()
-        gif.seek(gif.n_frames//2)
-        assert first != gif.convert("RGB").tobytes(), "El GIF no cambia entre fotogramas"
+        assert gif.n_frames >= 2 and gif.info["loop"] == 0
+        first = gif.convert("RGB")
+        differences=[]
+        duration=0
+        for i in range(gif.n_frames):
+            gif.seek(i)
+            duration+=gif.info["duration"]
+            box=ImageChops.difference(first,gif.convert("RGB")).getbbox()
+            if box:
+                differences.append(box)
+                assert box[0]>=915 and box[1]>=170 and box[2]<=1020 and box[3]<=275, "Se mueve algo fuera del ojo"
+        assert differences, "El GIF no cambia entre fotogramas"
+        assert duration==4000, "La duración del loop cambió"
     print(f"OK: skill, metadatos, {links} enlaces locales y recursos de {len(files)} archivos")
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 
 **Images with intention. Simple motion with character.**
 
-![Bienteveo animated bird, using Tony Ciencia's brand colors](assets/brand/hero.gif)
+![Bienteveo paper-cut bird: still body and one oversized blinking eye](assets/brand/hero.gif?v=2)
 
 An open Agent Skill for **Claude Code, Codex and Google Antigravity**. It helps
 creators describe believable photography, compose scenes and build small editable
@@ -20,20 +20,20 @@ Choose your agent; add `-g` for a global installation. Requires Node.js 22.20+.
 ## Try it
 
 ```text
-Use bienteveo: a man brewing coffee on a Colombian mountain farm.
-Hands and coffee in the foreground, the person in the middle,
-mountain ridges behind. Generate an image if a tool is available, 3:2.
+Use bienteveo: a Black man about to eat lunch at a beach in Cartagena.
+Show the first bite close to camera, with the beach and city behind.
+Generate an image if a tool is available, 4:3.
 ```
 
 ```text
 Use bienteveo: create a four-second loop of my bird icon blinking
-and floating gently. Deliver editable SVG and a static fallback.
+while keeping its body still. Deliver editable SVG and a static fallback.
 ```
 
 ## Explore
 
 - [Photo gallery and prompts](docs/ejemplos.md): synthetic images made with OpenAI
-  `image_gen`; Gemini prompt adaptations have not been run there.
+  image-generation tool. Four fictional scenes, each with its actual prompt.
 - [Three code animations](examples/motion.html): download and open in your browser.
   Includes pause and reduced motion; no external services.
 - [Animated SVG](assets/motion/bienteveo-loop.svg) and [motion guide](references/animacion.md).
@@ -56,3 +56,9 @@ Brand colors come from [Tony Ciencia](https://tonyciencia.com/), with the bird's
 yellow breast as its own accent. [Design references](docs/diseno.md).
 
 [Contribute](CONTRIBUTING.md) · [MIT license](LICENSE) · [Español](README.md)
+
+## Credits
+
+**Antonio Duque / Tony Ciencia:** concept and art direction.
+**Codex (OpenAI):** AI assistance with skill development, the paper-cut bird
+character, blinking animation, documentation, integration and validation.
