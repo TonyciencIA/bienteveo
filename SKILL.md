@@ -201,7 +201,9 @@ subir y en qué orden), **Ajustes** (parámetros del modelo, ver `MODELOS.md`).
 
 **Orden del prompt:** origen → qué pasa, dónde, quién → personas → lugar →
 luz y color → cámara y encuadre → exclusiones en el formato del modelo.
-**Largo:** 120 a 350 palabras. Corta adjetivos, nunca anclas.
+**Largo:** 120 a 350 palabras, respetando el límite de caracteres del proveedor.
+En FLUX.1 Schnell de Cloudflare, el esquema consultado limita el prompt a 2048
+caracteres: acorta antes de enviarlo. Corta adjetivos, conserva las anclas.
 
 **Lotes (Flow, Ads Ultimate, API):** cada prompt en un solo párrafo, separados por
 una línea en blanco. Bloque fijo de producto, luz y color repetido igual en todos;

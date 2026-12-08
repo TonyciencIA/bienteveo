@@ -2,5 +2,6 @@
 /output/
 /tmp/
 /.venv/
+/.wrangler/
 __pycache__/
 .DS_Store

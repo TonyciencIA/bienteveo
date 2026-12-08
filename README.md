@@ -106,6 +106,16 @@ Ese comando genera un GIF y un PNG localmente. [Cómo adaptar el movimiento →]
 cubren Gemini / Nano Banana, GPT Image, FLUX, Imagen y Veo.
 [Ver el método](SKILL.md) · [Ver adaptadores](MODELOS.md) · [Producto y lotes](PUBLICIDAD.md)
 
+### FLUX, probado con seis generaciones
+
+Comparamos Schnell, Klein 4B y Dev con las mismas escenas de Cartagena y bicicleta:
+seis generaciones, parámetros registrados y revisión visual de los fallos.
+[Ver imágenes, tiempos y costos estimados →](docs/prueba-flux.md)
+
+La prueba ejecutada corresponde a FLUX en Cloudflare. Gemini / Nano Banana y
+GPT Image tienen sus propios adaptadores; esta tanda no es una comparación
+entre los tres proveedores.
+
 ## De una frase a una pieza
 
 1. **Describe la intención:** qué pasa, para quién y dónde se publicará.

@@ -38,6 +38,8 @@ while keeping its body still. Deliver editable SVG and a static fallback.
   Includes pause and reduced motion; no external services.
 - [Animated SVG](assets/motion/bienteveo-loop.svg) and [motion guide](references/animacion.md).
 - [Model adapters](MODELOS.md): Gemini / Nano Banana, GPT Image, FLUX, Imagen and Veo.
+- [Six-image FLUX trial](docs/prueba-flux.md): actual Cloudflare outputs, settings,
+  latency, estimated pricing and visible failures. Other providers were not run in this trial.
 
 To reproduce the header GIF locally:
 

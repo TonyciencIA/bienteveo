@@ -21,7 +21,7 @@ def main():
         assert (ROOT/ui[key]).is_file(),ui[key]
     # Recursos del paquete: output y tmp quedan fuera intencionalmente.
     files = [p for p in ROOT.rglob("*") if p.is_file() and not any(
-        s in {".git","output","tmp",".venv","node_modules","__pycache__"} for s in p.relative_to(ROOT).parts)]
+        s in {".git","output","tmp",".venv",".wrangler","node_modules","__pycache__"} for s in p.relative_to(ROOT).parts)]
     links = 0
     for path in files:
         if path.suffix == ".md":

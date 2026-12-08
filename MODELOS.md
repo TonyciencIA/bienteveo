@@ -6,8 +6,27 @@ Antes de afirmar un parámetro de API, un costo o una función específica de un
 verifica la documentación del proveedor. Si no se conoce el modelo exacto, entrega
 un prompt y evita inventar parámetros.
 
+## Tres rutas principales
+
+| Ruta | Qué comprobar antes de generar | Qué conservar del brief |
+|---|---|---|
+| Gemini / Nano Banana | Modelo de imagen exacto y si acepta las referencias o la edición solicitadas | Escena, roles de los adjuntos, texto literal y color |
+| FLUX | Familia, versión y proveedor; cada endpoint admite controles distintos | Acción, relaciones físicas, luz y materiales |
+| GPT Image | Herramienta integrada o API y sus opciones efectivas | Composición, restricciones concretas y cambios en edición |
+
+Nano Banana es la familia de generación de imágenes de Gemini. No es el nombre
+del agente que carga la skill. Claude, Codex y Antigravity pueden redactar estos
+prompts; generar requiere la herramienta del proveedor correspondiente.
+
+Mantén la intención de la escena al cambiar de proveedor, pero no copies sus
+parámetros como si fueran intercambiables. Registra el identificador del modelo
+si está disponible; si la herramienta integrada no lo informa, indica eso.
+
 ## Gemini / Nano Banana
 
+- Comprueba el modelo de imagen disponible en el momento. Usa la documentación
+  actual para elegir versión y funciones; no fijes una versión por el nombre
+  comercial Nano Banana. En Gemini web, verifica el modo de imagen seleccionado.
 - Describe la escena en prosa: origen de la foto, acción, materiales, luz y encuadre.
 - Expresa los estados deseados en positivo: una calle vacía, una sola manivela,
   colores tal como los registraría la cámara y superficies sin texto añadido.
@@ -55,6 +74,9 @@ facturada son rutas distintas.
 
 ## FLUX
 
+- En Cloudflare Workers AI, lee [references/flux-cloudflare.md](references/flux-cloudflare.md).
+  La [prueba de seis imágenes](docs/prueba-flux.md) recoge resultados observados,
+  tiempos y fallos; es una primera comparación, no un ranking universal.
 - Usa lenguaje natural con el sujeto primero y hechos físicos medibles.
 - Prioriza estados deseados: ventana como única luz, colores normales, una calle
   vacía. No asumas que todos los modelos tienen un campo de prompt negativo.
@@ -68,6 +90,9 @@ facturada son rutas distintas.
 
 ## GPT Image
 
+- Si existe una herramienta integrada de imagen, usa sus controles reales. Si
+  el usuario pide la API, consulta el esquema de esa versión. No supongas que
+  la suscripción del chat cubre llamadas a una API facturada.
 - Abre con photo o photograph y el origen de la toma.
 - Separa sujeto, acción y planos de profundidad. Para interacciones, explica dónde
   se apoya cada objeto y qué mano realiza cada acción.
