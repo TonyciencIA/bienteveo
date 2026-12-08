@@ -4,7 +4,7 @@
 
 <h1 align="center">bienteveo</h1>
 <p align="center"><strong>Imágenes con intención. Animaciones con vida.</strong></p>
-<p align="center">Una skill abierta para Claude Code, Codex y Antigravity.<br>Fotografía creíble, composición y movimiento sencillo para creadores de contenido.</p>
+<p align="center">Una skill abierta para Claude Code, Codex y Antigravity.<br>Imágenes con GPT Image y Gemini/Nano Banana · Animaciones sencillas con código.</p>
 <p align="center"><a href="#empieza-aquí">Instalar</a> · <a href="#mira-lo-que-puedes-crear">Galería</a> · <a href="examples/motion.html">Demo HTML</a> · <a href="docs/ejemplos.md">Prompts</a> · <a href="README.en.md">English</a></p>
 
 ---
@@ -99,33 +99,22 @@ Ese comando genera un GIF y un PNG localmente. [Cómo adaptar el movimiento →]
 | Una foto casual o una escena compleja | Acción, planos, luz, materiales y prompt adaptado | Generador de imagen o copiar el prompt |
 | Una pieza de producto | Referencias, etiqueta, proporción y sesión consistente | Fotos reales del producto y generador compatible |
 | Un logo, título o loop animado | SVG, HTML/CSS o GIF con código editable | Navegador; Python y Pillow para el GIF incluido |
-| Un clip fotográfico | Secuencia por tiempos, cámara y audio | Proveedor de video configurado; guía para Veo |
 
 **Dos modos de fotografía:** *Foto encontrada*, para momentos cotidianos, y
 *Publicidad luminosa*, para piezas de marca con luz creíble. Los adaptadores
-cubren Gemini / Nano Banana, GPT Image, FLUX, Imagen y Veo.
+cubren **GPT Image y Gemini / Nano Banana**.
 [Ver el método](SKILL.md) · [Ver adaptadores](MODELOS.md) · [Producto y lotes](PUBLICIDAD.md)
-
-### FLUX, probado con seis generaciones
-
-Comparamos Schnell, Klein 4B y Dev con las mismas escenas de Cartagena y bicicleta:
-seis generaciones, parámetros registrados y revisión visual de los fallos.
-[Ver imágenes, tiempos y costos estimados →](docs/prueba-flux.md)
-
-La prueba ejecutada corresponde a FLUX en Cloudflare. Gemini / Nano Banana y
-GPT Image tienen sus propios adaptadores; esta tanda no es una comparación
-entre los tres proveedores.
 
 ## De una frase a una pieza
 
 1. **Describe la intención:** qué pasa, para quién y dónde se publicará.
-2. **Elige la salida:** fotografía, prompt, SVG, HTML/CSS, GIF o guion de video.
+2. **Elige la salida:** fotografía, prompt, SVG, HTML/CSS o GIF.
 3. **Construye y revisa:** composición y color en imágenes; tiempo y continuidad en loops.
 4. **Ajusta una cosa:** conserva lo que funciona y corrige el fallo concreto.
 
 La skill no incluye créditos ni añade herramientas de generación a tu cuenta.
-Las animaciones de código incluidas funcionan localmente; las fotografías y los
-videos dependen de tu proveedor. No se promete fidelidad exacta sin referencias.
+Las animaciones de código incluidas funcionan localmente; las fotografías dependen
+del generador configurado. No se promete fidelidad exacta sin referencias.
 
 ## Abierta para crear juntos
 
@@ -140,7 +129,7 @@ creadores la descubran.
 ```text
 bienteveo/
 ├── SKILL.md                 Entrada para el agente
-├── MODELOS.md               Adaptadores de imagen y video
+├── MODELOS.md               GPT Image y Gemini/Nano Banana
 ├── PUBLICIDAD.md            Producto, referencias y lotes
 ├── references/animacion.md   Dirección y entrega de movimiento
 ├── agents/openai.yaml       Ícono y metadatos de Codex

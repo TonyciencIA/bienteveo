@@ -1,8 +1,8 @@
 # Animación sencilla para creadores
 
 Usa código para un ícono que parpadea, texto que entra, una placa con nombre o un
-loop gráfico. Usa generación de video cuando la petición necesite movimiento
-fotográfico, personas o cambios de escena que no se resuelvan con formas.
+loop gráfico. Estas demos se resuelven con código; el alcance de generación de
+imágenes de la skill corresponde a GPT Image y Gemini/Nano Banana.
 
 ## Decide el archivo según el destino
 

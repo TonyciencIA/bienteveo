@@ -1,6 +1,6 @@
 ---
 name: bienteveo
-description: Crea imágenes con composición y luz creíbles, adapta prompts fotográficos al generador disponible y construye animaciones sencillas en SVG, HTML/CSS o GIF. Úsala para contenido visual, escenas con varios planos, productos con referencias y loops para creadores. No sustituye un editor de video completo.
+description: Crea imágenes con composición y luz creíbles para GPT Image y Gemini/Nano Banana, y construye animaciones sencillas en SVG, HTML/CSS o GIF. Úsala para contenido visual, escenas con varios planos, productos con referencias y loops para creadores.
 ---
 
 # bienteveo
@@ -8,12 +8,15 @@ description: Crea imágenes con composición y luz creíbles, adapta prompts fot
 ## Elige la salida
 
 - **Imagen o prompt fotográfico:** sigue el método Realismo Ultra de abajo. Si se
-  pide un archivo, usa el generador disponible; si solo se pide el prompt, entrégalo.
+  pide un archivo, usa GPT Image o Gemini/Nano Banana si están disponibles; si solo
+  se pide el prompt, entrégalo adaptado a una de esas dos familias.
 - **Animación sencilla con código** (ícono, título, entrada de texto, loop o placa):
   lee [references/animacion.md](references/animacion.md). Entrega SVG, HTML/CSS o
   GIF real y editable. Las reglas de cámara de esta página solo aplican a fotografía.
-- **Video fotográfico generado:** usa el adaptador Veo de [MODELOS.md](MODELOS.md),
-  verificando primero qué proveedor y opciones existen en el entorno.
+
+Los generadores de imagen compatibles son **GPT Image y Gemini/Nano Banana**.
+Elige entre ellos según el pedido y las herramientas disponibles. Si ninguno está
+configurado, entrega el prompt y explica qué falta para generar el archivo.
 
 Para piezas de Tony Ciencia, los colores verificados están en
 [assets/brand/tokens.json](assets/brand/tokens.json). Para otra marca, respeta su
@@ -126,7 +129,7 @@ Escribe solo cosas que la cámara habría registrado.
 **Luz (obligatoria, siempre con fuente y dirección):**
 "soft daylight from a large window camera-left; the far wall falls into soft shadow".
 
-**Color (obligatorio en modelos de Google y en FLUX): la guarda contra el amarillo.**
+**Color (obligatorio): la guarda contra el amarillo.**
 Los modelos tienden a calentar todo. Escribe siempre una temperatura y blancos reales:
 "neutral white balance around 5500 K, whites stay clean white, true-to-life skin
 tones, no amber, sepia or golden cast". Si la escena es de noche o con lámpara, dilo,
@@ -161,8 +164,8 @@ cortado, más aire arriba del que dejaría un profesional).
 
 Formato por destino: feed Meta 4:5 · historias, reels y TikTok 9:16 · YouTube 16:9 ·
 foto de celular 4:3 · cámara 3:2. Usa 1:1 solo si el destino es cuadrado.
-En Flow, Gemini y Ads Ultimate el formato se elige en la interfaz: escríbelo igual en
-el prompt para que la composición lo respete.
+Cuando la herramienta ofrezca un selector de formato, ajústalo y escribe también
+la relación de aspecto en el prompt para que la composición lo respete.
 
 ---
 
@@ -202,10 +205,9 @@ subir y en qué orden), **Ajustes** (parámetros del modelo, ver `MODELOS.md`).
 **Orden del prompt:** origen → qué pasa, dónde, quién → personas → lugar →
 luz y color → cámara y encuadre → exclusiones en el formato del modelo.
 **Largo:** 120 a 350 palabras, respetando el límite de caracteres del proveedor.
-En FLUX.1 Schnell de Cloudflare, el esquema consultado limita el prompt a 2048
-caracteres: acorta antes de enviarlo. Corta adjetivos, conserva las anclas.
+Corta adjetivos, conserva las anclas.
 
-**Lotes (Flow, Ads Ultimate, API):** cada prompt en un solo párrafo, separados por
+**Lotes:** cada prompt en un solo párrafo, separados por
 una línea en blanco. Bloque fijo de producto, luz y color repetido igual en todos;
 solo cambia la escena. Detalle en `PUBLICIDAD.md`.
 
@@ -218,7 +220,7 @@ solo cambia la escena. Detalle en `PUBLICIDAD.md`.
 - [ ] Abre con frase de origen que dice "photo" o "photograph"
 - [ ] Tiene fuente de luz, dirección y temperatura de color
 - [ ] Tiene formato, distancia, posición del sujeto y un rasgo de cámara común
-- [ ] Exclusiones escritas como pide el modelo (en FLUX y Google: en positivo)
+- [ ] Exclusiones escritas como pide el modelo (en Gemini/Nano Banana: en positivo)
 - [ ] Ninguna palabra prohibida; nada de pesos `(x:1.5)`, `::` ni `--no`
 - [ ] El texto dentro de la imagen va sin comillas tipográficas (ver `MODELOS.md`)
 

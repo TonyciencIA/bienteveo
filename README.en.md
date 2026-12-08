@@ -4,7 +4,8 @@
 
 <p align="center"><img src="assets/bienteveo-pixel-art.png" width="320" alt="Bienteveo pixel-art logo: a plump yellow and orange kiskadee with an enlarged eye."></p>
 
-An open Agent Skill for **Claude Code, Codex and Google Antigravity**. It helps
+An open Agent Skill for **Claude Code, Codex and Google Antigravity**, targeting
+**GPT Image and Gemini / Nano Banana**. It helps
 creators describe believable photography, compose scenes and build small editable
 animations in SVG, HTML/CSS or GIF.
 
@@ -37,9 +38,7 @@ while keeping its body still. Deliver editable SVG and a static fallback.
 - [Three code animations](examples/motion.html): download and open in your browser.
   Includes pause and reduced motion; no external services.
 - [Animated SVG](assets/motion/bienteveo-loop.svg) and [motion guide](references/animacion.md).
-- [Model adapters](MODELOS.md): Gemini / Nano Banana, GPT Image, FLUX, Imagen and Veo.
-- [Six-image FLUX trial](docs/prueba-flux.md): actual Cloudflare outputs, settings,
-  latency, estimated pricing and visible failures. Other providers were not run in this trial.
+- [Model adapters](MODELOS.md): GPT Image and Gemini / Nano Banana.
 
 To reproduce the header GIF locally:
 
@@ -48,7 +47,7 @@ python -m pip install -r requirements.txt
 python scripts/render_demo.py --output output/my-demo --width 960
 ```
 
-The skill supplies instructions, not image/video credits or generator access.
+The skill supplies instructions, not image credits or generator access.
 Code demos run locally; generated photography requires a configured provider.
 Agent compatibility follows the open skill format and documented install paths;
 it does not mean every provider has been tested in every agent.

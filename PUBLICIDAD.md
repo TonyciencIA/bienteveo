@@ -38,7 +38,7 @@ tidy": uno o dos objetos de uso.
 
 Deja libre el 14 % superior e inferior si irá a historias o reels.
 
-## Lote para Flow / Ads Ultimate
+## Lote de imágenes
 
 - Un prompt por párrafo, **sin saltos de línea dentro**, separados por **una línea en
   blanco**. Cada bloque es una tarea.
