@@ -33,9 +33,17 @@ Se consultaron sus repositorios públicos; no se copiaron sus ilustraciones,
 plantillas ni código. No hay afiliación con esos proyectos. La estructura ayuda
 a entender y compartir la skill; no garantiza difusión ni resultados virales.
 
-## El observador de papel
+## Logo aprobado · pixel art
 
-El personaje actual tiene cuerpo asimétrico de papel recortado, pico exagerado,
+El logo de Bienteveo es `assets/bienteveo-pixel-art.png`: un bichofué regordete,
+de pecho amarillo y alas naranjas, con el ojo ampliado y fondo transparente.
+Se creó con la herramienta integrada de imágenes a partir de una referencia
+aportada por Antonio y fue seleccionado por él para el proyecto. Se conserva
+el archivo aprobado sin modificarlo. La portada y el ícono de la skill lo utilizan.
+
+## Demo vectorial · el observador de papel
+
+El personaje de demostración tiene cuerpo asimétrico de papel recortado, pico exagerado,
 un ojo desproporcionado, ala angulosa y patas desparejas. Mantiene la identidad
 amarilla, blanca y negra del bichofué, con el azul de Tony Ciencia en los detalles.
 Solo parpadea el ojo: ni el cuerpo ni los textos de la cabecera oscilan.

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/hero.gif?v=2" width="1000" alt="Bienteveo. El observador de papel: cuerpo quieto, pico exagerado y un ojo enorme que parpadea.">
+  <img src="assets/bienteveo-pixel-art.png" width="320" alt="Logo Bienteveo en pixel art: bichofué regordete, pecho amarillo, alas naranjas y ojo ampliado sobre una rama.">
 </p>
 
 <h1 align="center">bienteveo</h1>
@@ -71,12 +71,12 @@ Estas cuatro fotografías son **sintéticas**, generadas con la herramienta inte
 de imágenes de OpenAI. Las personas y situaciones son ficticias; no son registros
 documentales. Cada ejemplo incluye el prompt utilizado.
 
-### El observador de papel
+### Demos de animación
 
-Pico imposible, ala recortada y un ojo que se toma muy en serio mirar. El cuerpo
-permanece inmóvil; solo el ojo parpadea brevemente cada cuatro segundos.
+La demo vectorial del observador de papel tiene pico exagerado y un ojo que
+parpadea cada cuatro segundos, con el cuerpo inmóvil.
 
-La cabecera es un **GIF hecho con código**, no un video generado. Incluimos su
+El [banner de demostración](assets/brand/hero.gif) es un **GIF hecho con código**. Incluimos su
 script, un [cuadro estático](assets/brand/hero.png) y un
 [SVG animado editable](assets/motion/bienteveo-loop.svg).
 

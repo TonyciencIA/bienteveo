@@ -2,7 +2,7 @@
 
 **Images with intention. Simple motion with character.**
 
-![Bienteveo paper-cut bird: still body and one oversized blinking eye](assets/brand/hero.gif?v=2)
+<p align="center"><img src="assets/bienteveo-pixel-art.png" width="320" alt="Bienteveo pixel-art logo: a plump yellow and orange kiskadee with an enlarged eye."></p>
 
 An open Agent Skill for **Claude Code, Codex and Google Antigravity**. It helps
 creators describe believable photography, compose scenes and build small editable
