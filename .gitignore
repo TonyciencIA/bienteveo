@@ -1,0 +1,6 @@
+# Entregas y comprobaciones locales de esta conversación.
+/output/
+/tmp/
+/.venv/
+__pycache__/
+.DS_Store

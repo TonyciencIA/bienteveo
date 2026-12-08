@@ -1,9 +1,14 @@
 ---
-name: realismo-ultra
-description: Escribe prompts de imagen y video que dan fotos que parecen tomadas por una persona y no generadas por IA, ajustados a cada modelo - Nano Banana / Gemini (Google Flow), Imagen y Veo, FLUX (1.1 Pro Ultra raw, Kontext, FLUX.2) y GPT Image. Usar cuando pidan una foto realista de personas, casas, comida, productos, calles o eventos, "que no parezca IA", "que se vea real", cuando una imagen salió plástica, amarillenta, de catálogo o falsa, cuando haya que mantener idéntico un producto con su etiqueta usando fotos de referencia, o para armar lotes de prompts publicitarios luminosos para Flow o la extensión Ads Ultimate. NO usar para ilustración, anime, pixel art, 3D estilizado, logos, íconos, infografías ni mockups de interfaz.
+name: bienteveo
+description: Escribe y mejora prompts de fotografía y video realistas para Gemini/Nano Banana, Imagen, Veo, FLUX y GPT Image. Úsala para escenas cotidianas, composición con varios planos, productos con referencias y publicidad luminosa, o para corregir piel plástica, luz artificial y tinte amarillo. No está orientada a ilustración, logos ni interfaces.
 ---
 
-# Realismo Ultra
+# bienteveo
+
+Motor: **Realismo Ultra**. Entrega prompts adaptados al generador elegido. Si el usuario
+pide también generar la imagen, utiliza una herramienta de imagen disponible y verifica
+el archivo resultante. Si no está disponible, entrega el prompt y explica cómo usarlo;
+no presentes una descripción de texto como una imagen generada.
 
 Una sola idea manda: **escribe lo que una cámara podría medir, no lo que sientes.**
 "Luz de una ventana a la izquierda, la pared del fondo cae en sombra" se puede dibujar.
@@ -24,7 +29,7 @@ dentro de la imagen va siempre en el idioma final del anuncio.
 3. **Origen:** quién tomó la foto, con qué aparato y en qué momento (sección 4).
 4. **Hechos físicos:** luz, color, materiales, cuerpo y desorden (sección 5).
 5. **Adaptador del modelo:** cómo se dicen las exclusiones, las referencias y el
-   texto según el modelo. Ver `MODELOS.md`.
+   texto según el modelo. Lee la sección relevante de [MODELOS.md](MODELOS.md).
 6. **Entrega** en el formato de la sección 8 y pasa la revisión de la sección 9.
 
 Si el pedido es ambiguo, elige la versión más cotidiana, dila en la línea de
@@ -51,7 +56,7 @@ decisiones y escribe el prompt. Solo preguntas si un límite lo exige.
 **Modo `Foto encontrada`:** el objetivo es que nadie note que es IA.
 **Modo `Publicidad luminosa`:** el objetivo es un anuncio aesthetic, muy luminoso,
 con el producto idéntico y legible. La luz es bonita pero tiene una fuente real.
-Receta completa en `PUBLICIDAD.md`.
+Lee [PUBLICIDAD.md](PUBLICIDAD.md) cuando el pedido sea un anuncio o un lote de producto.
 
 | Tipo | Origen por defecto |
 |---|---|

@@ -1,95 +1,93 @@
 # Adaptadores por modelo
 
-Lo de `SKILL.md` vale para todos. Aquí está solo lo que cambia según el modelo.
-**Vigencia:** revisado en diciembre de 2026. Si el usuario nombra una versión más nueva,
-verifica en la documentación oficial los parámetros antes de afirmarlos.
+Usa el método de [SKILL.md](SKILL.md) y lee solo el adaptador del generador de destino.
+Estas son pautas de redacción; las versiones, opciones y precios pueden cambiar.
+Antes de afirmar un parámetro de API, un costo o una función específica de una versión,
+verifica la documentación del proveedor. Si no se conoce el modelo exacto, entrega
+un prompt y evita inventar parámetros.
 
----
+## Gemini / Nano Banana
 
-## Nano Banana · Gemini Image (Google Flow, Gemini, AI Studio, Vertex)
+- Describe la escena en prosa: origen de la foto, acción, materiales, luz y encuadre.
+- Expresa los estados deseados en positivo: una calle vacía, una sola manivela,
+  colores tal como los registraría la cámara y superficies sin texto añadido.
+- Incluye fuente y dirección de luz, temperatura de color y blancos neutros.
+  Por ejemplo: neutral white balance around 5500 K; whites stay clean white.
+- Rotula los adjuntos por función: Image 1 is the exact product. Image 2 is a
+  generated composition reference. Una imagen generada no valida el producto real.
+- Para texto en imagen, da una frase corta, posición y tipografía. Formato útil:
+  a headline that reads: El olor vive en la tela (the headline has no quotation marks).
+- Escribe la relación de aspecto en el prompt y ajústala en la interfaz si ofrece selector.
+- Para editar, especifica el cambio y lo que permanece: Change only the wall color;
+  keep composition, product, lighting and background unchanged.
 
-Incluye Gemini 2.5 Flash Image, Gemini 3 Pro Image y las versiones que Flow muestra
-como "Nano Banana 2.x".
+Usar Gemini CLI no implica tener una herramienta de imagen configurada. Comprueba
+herramientas y autenticación antes de prometer un archivo. Gemini web y una API
+facturada son rutas distintas.
 
-- **Prosa narrativa, no lista de palabras.** Describe la escena como se la contarías
-  a un fotógrafo. Entiende español; el inglés suele dar algo más de precisión.
-- **Exclusiones en positivo.** Funciona peor "no cars" que "an empty street". Cambia
-  cada exclusión por el estado deseado: "the surface is clear except for the bottle",
-  "the only text in the image is the headline".
-- **Guarda de color siempre.** Es el modelo que más calienta las imágenes: pon la
-  temperatura en Kelvin y "whites stay clean white" en cada prompt.
-- **Referencias:** acepta varias imágenes. Rotúlalas por rol ("Image 1 is…") y
-  pide fidelidad de forma, etiqueta y texto. Para producto, sube la foto del envase y
-  la etiqueta plana en alta resolución.
-- **Texto dentro de la imagen:** lo escribe bien. **No uses comillas de ningún tipo**
-  alrededor del texto (« », " ", ' '): el modelo las dibuja. Formato que funciona:
-  `a bold sans-serif headline at the top that reads: El olor vive en la tela (the
-  headline has no quotation marks)`. Una sola frase corta por imagen.
-- **Formato:** se elige en la interfaz (4:5, 9:16, 16:9…). Repítelo en el prompt.
-- **Edición:** conversacional. "Change only X; keep everything else identical."
-- **Flow:** imágenes con Nano Banana no gastan créditos; el nivel de "thinking" alto
-  mejora la fidelidad de etiquetas. Las imágenes llevan marca SynthID.
+[Documentación de imagen de Gemini](https://ai.google.dev/gemini-api/docs/image-generation)
+· [Ayuda de Gemini web](https://support.google.com/gemini/answer/14286560)
 
-## Imagen (Google)
+## Imagen
 
-- Prompt en inglés, descriptivo y concreto; respeta mejor prompts cortos y ordenados
-  (sujeto → contexto → luz → cámara).
-- No usa imágenes de referencia de producto como Nano Banana: para envases reales,
-  prefiere Nano Banana.
-- Exclusiones: en positivo dentro del prompt. Si tu versión ofrece un campo de prompt
-  negativo, pon ahí las exclusiones como lista simple de sustantivos.
-- Misma guarda de color que Nano Banana.
+- Redacta un prompt concreto: sujeto, contexto, luz y encuadre. El inglés es una
+  opción práctica; conserva en el idioma final cualquier texto que deba verse.
+- Prefiere estados deseados dentro del prompt. Usa un campo negativo únicamente
+  si el modelo y la interfaz elegidos lo ofrecen.
+- Mantén la referencia de temperatura de color y blancos neutros.
+- Para producto idéntico, verifica que el modo elegido acepte las referencias
+  necesarias; el texto por sí solo no garantiza forma ni etiqueta.
 
-## Veo (video de Google, en Flow o API)
+[Documentación de Imagen](https://ai.google.dev/gemini-api/docs/imagen)
 
-- Estructura por tiempos: `0-2 s: … 2-5 s: … 5-8 s: …`, con plano, movimiento de
-  cámara y acción en cada tramo.
-- **Audio explícito:** describe el ambiente y los efectos. Si la voz va aparte
-  (ElevenLabs), escribe "no voices, no dialogue, no narration, no music" o el modelo
-  inventa diálogo.
-- Diálogo, si lo quieres: entre comillas y atribuido ("she says: …"). Pide "no
-  subtitles" para que no los queme.
-- **Producto:** en modo Ingredientes el envase cambia con facilidad. Para fidelidad
-  usa Frames con una imagen aprobada como primer cuadro, o acepta que cambie la forma.
-- 8 s de clip caben en 15 a 18 palabras de locución.
+## Veo
 
-## FLUX (Black Forest Labs)
+- Divide la acción por tiempos: 0–2 s, 2–5 s, 5–8 s, adaptados a la duración real.
+  Incluye plano, movimiento de cámara y acción en cada tramo.
+- Describe ambiente y efectos de audio. Si la voz se añade después, pide
+  explícitamente no voices, no dialogue, no narration, no music.
+- Atribuye el diálogo si lo hay y aclara si debe aparecer subtitulado.
+- Para un producto concreto, usa un primer cuadro o referencias cuando el modo lo
+  permita. Revisa que la forma se mantenga durante el movimiento.
+- Ajusta la locución al ritmo y duración del clip; comprueba el resultado hablado.
 
-- **Prosa natural, sujeto primero.** El codificador entiende frases completas; las
-  listas de etiquetas rinden peor.
-- **Sin prompt negativo.** FLUX no tiene campo negativo y escribir "no X" puede
-  sembrar X. Todo en positivo.
-- **FLUX 1.1 Pro Ultra:** el modo `raw` da el look más natural de foto encontrada;
-  úsalo para el modo `Foto encontrada`.
-- **FLUX.1 dev / schnell:** una guía (guidance) baja suele verse más natural y una alta
-  más "plástica". Prueba valores bajos primero y sube solo si no obedece.
-- **FLUX.1 Kontext (edición):** instrucción directa: "Change the wall color to white
-  while keeping the person, pose, lighting and framing unchanged". Nombra lo que se
-  conserva.
-- **FLUX.2:** admite varias referencias y prompts estructurados; los colores de marca
-  se pueden dar en hexadecimal ("the cap is #5C3A21").
-- Texto en imagen: frases cortas, sin comillas tipográficas, y posición explícita.
+[Documentación de Veo](https://ai.google.dev/gemini-api/docs/video)
 
-## GPT Image (OpenAI: ChatGPT Images, gpt-image-*)
+## FLUX
 
-- Pide explícitamente "a photo" o "a photograph".
-- **Exclusiones:** una línea final `Constraints:` con 3 a 5 exclusiones literales
-  ("No studio lighting. No color grading. No retouching. No text or watermark.").
-  Más de cinco compiten entre sí.
-- En la API: salida `jpeg`, borrador en calidad baja o media y final en alta; ambos
-  lados del tamaño múltiplos de 16. Tras un bloqueo de moderación, reescribe; nunca
-  repitas igual.
-- No hay semilla documentada: para la misma persona entre imágenes, usa una imagen
-  aprobada como referencia rotulada.
+- Usa lenguaje natural con el sujeto primero y hechos físicos medibles.
+- Prioriza estados deseados: ventana como única luz, colores normales, una calle
+  vacía. No asumas que todos los modelos tienen un campo de prompt negativo.
+- Define blancos neutros y temperatura de color cuando el color sea importante.
+- En edición, especifica qué cambia y qué queda igual. Para producto, usa las
+  referencias admitidas por la versión y describe fidelidad de forma, color y texto.
+- Si la interfaz ofrece un modo raw, guidance u otros controles, verifica sus
+  nombres y rangos antes de recomendarlos.
 
----
+[Documentación de Black Forest Labs](https://docs.bfl.ai/)
 
-## Tabla rápida
+## GPT Image
 
-| | Nano Banana | Imagen | FLUX | GPT Image |
+- Abre con photo o photograph y el origen de la toma.
+- Separa sujeto, acción y planos de profundidad. Para interacciones, explica dónde
+  se apoya cada objeto y qué mano realiza cada acción.
+- Usa una línea final Constraints: con unas pocas exclusiones concretas, por ejemplo:
+  No studio lighting. No color grading. No beauty retouching. No text or watermark.
+- Para consistencia de producto o persona, usa una referencia admitida por la
+  herramienta. No prometas reproducibilidad por semilla sin verificarla.
+- El formato del archivo, la resolución y la transparencia se configuran según la
+  herramienta disponible. No traslades parámetros de API a una interfaz que no los tiene.
+- Si una herramienta rechaza la solicitud, lee el motivo y respeta sus límites;
+  no acumules reintentos para eludir un rechazo.
+
+[Documentación de OpenAI Images](https://platform.openai.com/docs/guides/image-generation)
+
+## Comparación rápida
+
+| Familia | Redacción | Referencias | Texto | Revisar |
 |---|---|---|---|---|
-| Estilo de prompt | prosa | prosa corta | prosa, sujeto primero | prosa |
-| Exclusiones | en positivo | positivo o campo negativo | solo positivo | línea `Constraints:` |
-| Referencias de producto | sí, varias | no | FLUX.2 / Kontext | sí (edición) |
-| Texto en imagen | muy bueno, sin comillas | bueno | bueno, corto | bueno |
-| Riesgo típico | tinte amarillo, comillas dibujadas | look de stock | plástico con guía alta | porcelana, grade de cine |
+| Gemini / Nano Banana | Prosa narrativa y estados deseados | Según modo disponible | Corto, posición y tipografía explícitas | Color y fidelidad del producto |
+| Imagen | Escena concisa y física | Según modo disponible | Según modelo | Luz y encuadre |
+| FLUX | Lenguaje natural y estados deseados | Según versión | Frases cortas | Materiales y color |
+| GPT Image | Foto explícita y restricciones breves | Según herramienta | Literal y situado | Manos, objetos y retoque |
+| Veo | Acción por tiempos | Según modo disponible | Diálogo atribuido | Continuidad y audio |
